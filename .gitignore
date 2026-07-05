@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/raw/
+data/splits/
+models/*.pth
+models/*.png
+mlruns/
+.pytest_cache/
+.DS_Store
+*.egg-info/
